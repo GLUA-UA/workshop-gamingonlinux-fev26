@@ -549,6 +549,44 @@ Alguns modelos permitem também streaming através de Moonlight ou Steam Link, f
 
 ---
 
+## Jogos com **Kernel-level Anti-Cheat**
+
+1. Riot Games (Vanguard)
+	-  Valorant
+
+	- League of Legends
+
+2. Activision / Blizzard (Ricochet)
+
+Embora o Overwatch 2 funcione perfeitamente (não usa kernel-level), a saga Call of Duty está bloqueada.
+
+3. Electronic Arts (EA Anti-Cheat)
+
+A EA mudou a sua política recentemente, tornando-se mais agressiva contra o Linux.
+- Apex Legends
+
+- EA Sports FC 24 / 25 / 26
+
+    Battlefield 2042 / Battlefield 6: Utilizam o sistema Javelin/EA AC, sendo incompatíveis.
+
+4. Epic Games & BattlEye
+
+O Easy Anti-Cheat (EAC) e o BattlEye têm versões para Linux, mas a produtora precisa de ativar esse suporte. Estes decidiram não o fazer:
+- Fortnite
+
+- Rainbow Six Siege
+
+- Destiny 2
+
+- PUBG
+
+5. Outros Títulos
+- Grand Theft Auto Online
+
+- Escape from Tarkov
+
+- Rust
+
 ## Comandos Úteis
 
 Atualizar Flatpak:
@@ -566,3 +604,4 @@ flatpak update
 ```sh
     flatpak uninstall --unused
 ```
+
