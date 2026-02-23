@@ -1,5 +1,5 @@
 # 🎮 Gaming no Linux
-## Tudo o que precisas de saber para jogar livremente!
+Tudo o que precisas de saber para jogar livremente!
 
 ---
 
