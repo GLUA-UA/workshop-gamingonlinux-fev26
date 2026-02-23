@@ -1,6 +1,8 @@
 # 🎮 Gaming no Linux
 ## Tudo o que precisas de saber para jogar livremente!
 
+---
+
 ## Flatpak & Flathub
 Instalar o Flatpak:
 
