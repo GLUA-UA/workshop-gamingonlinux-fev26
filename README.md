@@ -587,6 +587,61 @@ O Easy Anti-Cheat (EAC) e o BattlEye têm versões para Linux, mas a produtora p
 
 - Rust
 
+## Melhores distros para gaming
+
+1. Nobara Project (A Escolha do Especialista)
+
+Criada por GloriousEggroll (o mesmo programador por trás do GE-Proton)
+
+    Base: Fedora.
+
+    Otimizações: Vem com um kernel altamente modificado para baixa latência, correções para drivers NVIDIA integradas e patches de performance que o Fedora oficial não inclui.
+
+    Vantagem: As dependências do Wine, codecs e bibliotecas Steam já vêm pré-configuradas.
+
+2. Bazzite (A Experiência "Consola" / SteamOS)
+
+Se queres que o teu PC se comporte como uma Steam Deck (ou se tens uma consola portátil como a Lenovo Legion Go ou ASUS ROG Ally), o Bazzite é imbatível.
+
+    Base: Fedora (Atomic/Immutable).
+
+    Otimizações: Utiliza uma arquitetura imutável. Inclui drivers proprietários e otimizações específicas para comandos e ecrãs OLED/HDR.
+
+    Vantagem: Podes escolher a interface Game Mode da Valve, além disso é extremamente estável
+
+3. EndeavourOS 
+
+Para quem quer o máximo de performance bruta e o kernel mais recente possível (Bleeding Edge), sem a complexidade de instalar o Arch Linux do zero.
+
+    Base: Arch Linux.
+
+    Otimizações: Sendo Rolling Release, recebes as novas versões do Kernel e do Mesa (drivers AMD/Intel) horas após o lançamento oficial.
+
+    Dica: Podes instalar facilmente o kernel linux-zen ou linux-tkg através do terminal para ganhar uns FPS extra e reduzir o stuttering.
+
+4. Pop!_OS (A Escolha Sólida com COSMIC)
+
+A System76 renovou o Pop!_OS com o ambiente de trabalho COSMIC (escrito em Rust), que é incrivelmente leve e eficiente no uso de recursos do GPU.
+
+    Base: Ubuntu.
+
+    Otimizações: Gestão de energia excelente (especialmente para portáteis gaming) e um instalador dedicado para quem tem gráficas NVIDIA.
+
+    Vantagem: O gestor de janelas (Auto-tiling) é fantástico para quem joga e faz stream/discord ao mesmo tempo.
+
+
+### O que torna estas distros "Otimizadas"?
+
+Quando falamos de "binários e kernel otimizados", referimo-nos a três coisas técnicas que estas distros fazem por ti:
+
+    Schedulers: Usam kernels (como o Zen ou Bore) que priorizam o processo do jogo sobre tarefas de fundo.
+
+    Fsync / Esync: Camadas que permitem que o Proton comunique com o hardware de forma muito mais rápida, essencial para evitar quebras de FPS.
+
+    Mesa-Git: Algumas permitem usar as versões de desenvolvimento dos drivers, o que em 2026 é vital para suporte a Ray Tracing e novas tecnologias de Upscaling (FSR/DLSS).
+
+    Se tens uma gráfica NVIDIA, a minha recomendação pessoal é Nobara ou Pop!_OS. Se usas AMD, a Bazzite ou EndeavourOS vão dar-te uma experiência mais fluida
+
 ## Comandos Úteis
 
 Atualizar Flatpak:
@@ -604,4 +659,5 @@ flatpak update
 ```sh
     flatpak uninstall --unused
 ```
+
 
