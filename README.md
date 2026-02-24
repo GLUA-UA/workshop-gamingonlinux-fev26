@@ -640,7 +640,7 @@ Quando falamos de "binários e kernel otimizados", referimo-nos a três coisas t
 
     Mesa-Git: Algumas permitem usar as versões de desenvolvimento dos drivers, o que em 2026 é vital para suporte a Ray Tracing e novas tecnologias de Upscaling (FSR/DLSS).
 
-    Se tens uma gráfica NVIDIA, a minha recomendação pessoal é Nobara ou Pop!_OS. Se usas AMD, a Bazzite ou EndeavourOS vão dar-te uma experiência mais fluida
+    Se tens uma gráfica NVIDIA, a recomendação é Nobara ou Pop!_OS. Se usas AMD, a Bazzite ou EndeavourOS vão dar-te uma experiência mais fluida
 
 ## Comandos Úteis
 
@@ -659,5 +659,6 @@ flatpak update
 ```sh
     flatpak uninstall --unused
 ```
+
 
 
